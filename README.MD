@@ -1,10 +1,6 @@
 # 🛒 E-Commerce Product Management System
 
 <p align="center">
-  <img src="readme-files/ecommerce-backend-banner.png" alt="E-Commerce Product Management System Architecture" width="100%">
-</p>
-
-<p align="center">
   <b>A RESTful E-Commerce Backend built with Node.js, Express.js, MongoDB, and AWS.</b>
 </p>
 
